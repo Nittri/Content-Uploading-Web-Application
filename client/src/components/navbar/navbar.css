@@ -1,0 +1,173 @@
+/* Base navbar layout */
+.navbar {
+  height: 60px;
+  box-sizing: border-box;
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-between;
+  top: 0;
+  position: fixed;
+  background-color: #121212;
+  z-index: 10;
+}
+
+/* Left and right sections */
+.navbar-left,
+.navbar-right {
+  gap: 10px;
+  display: flex;
+  width: fit-content;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* Center search bar */
+.navbar-middle {
+  gap: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+}
+
+.navbarHamburger {
+  height: 40px;
+  width: 40px;
+  display: flex;
+  color: rgb(151, 151, 151);
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* Search bar */
+.navsearchbar {
+  height: 40px;
+  width: 100%;
+  border-radius: 20px;
+  background-color: rgb(209, 205, 205);
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  gap: 10px;
+}
+
+#navsearchbartext {
+  height: 30px;
+  flex-grow: 1;
+  max-width: 100%;
+  border: none;
+  background-color: transparent;
+  outline: none;
+}
+
+#navsearchbartext::placeholder {
+  font-weight: bold;
+  color: rgb(0, 0, 0);
+  font-size: 13px;
+}
+
+.navsearchbaricon {
+  height: 30px;
+  width: 30px;
+  background-color: rgb(209, 205, 205);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgb(0, 0, 0);
+  cursor: pointer;
+}
+
+/* Profile picture */
+.navbar-profile-pic {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* Profile dropdown */
+.navbar-profile-dropdown {
+  position: absolute;
+  top: 54px;
+  right: 0;
+  width: 120px;
+  border-radius: 4px;
+  padding: 6px;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(209, 205, 205);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.navbar-profile-Login,
+.navbar-profile-Logout,
+.navbar-profile-item {
+  height: 20px;
+  padding: 5px;
+  background-color: rgb(209, 205, 205);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  border-radius: 4px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.navbar-profile-Login:hover,
+.navbar-profile-Logout:hover,
+.navbar-profile-item:hover {
+  background-color: rgb(119, 119, 119);
+}
+
+/* Sidebar dropdown */
+.navbar-sidebar-dropdown {
+  position: absolute;
+  top: 54px;
+  left: 0;
+  width: 140px;
+  border-radius: 4px;
+  padding: 6px;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(209, 205, 205);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+/* Sidebar items */
+.navbar-sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.navbar-sidebar-item:hover {
+  background-color: rgb(119, 119, 119);
+}
+
+/* Icon styling */
+.sidebar-icon {
+  font-size: 1.2rem;
+}
+
+.sidebar-icon.settings {
+  color: rgb(130, 128, 128);
+}

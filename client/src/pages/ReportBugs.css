@@ -1,0 +1,60 @@
+.report-bugs-layout {
+  height: calc(100vh - 60px); 
+  margin-top: 60px;           
+  overflow-y: auto;
+  display: flex;
+  justify-content: center;
+  background-color: #121212;
+}
+
+.report-bugs-scroll {
+  max-width: 600px;
+  width: 100%;
+  padding: 2rem;
+  font-family: sans-serif;
+  color: #333;
+}
+
+.header {
+  background-color: rgb(209, 205, 205);
+  text-align: center;
+  padding: 1rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border-radius: 6px;
+  margin-bottom: 2rem;
+}
+
+.section {
+  margin-bottom: 2rem;
+
+}
+
+.label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: white;
+}
+
+.priority-options {
+  display: flex;
+  gap: 2rem;
+  color: white;
+}
+
+.priority-options label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+textarea {
+  width: 100%;
+  height: 150px;
+  padding: 1rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  resize: vertical;
+}
